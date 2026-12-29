@@ -1,6 +1,6 @@
 # Simple Voting App
 
-Repository: https://github.com/0xyz-exe/simple-voting-app-laravel
+Repository: [https://github.com/0xyz-exe/simple-voting-app-laravel](https://github.com/dineshkummarc/simple-voting-app-laravel)
 
 ## Screenshots
 
